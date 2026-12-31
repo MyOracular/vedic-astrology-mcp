@@ -4,6 +4,8 @@
 
 [English](../README.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [ગુજરાતી](README.gu.md) · [اردو](README.ur.md) · [العربية](README.ar.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Русский](README.ru.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · 简体中文 · [繁體中文](README.zh-tw.md)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-myoracular-vedic-astrology-mcp-1c4cbd1a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-myoracular-vedic-astrology-mcp-1c4cbd1a)
+
 在 Claude、ChatGPT、Gemini 或任何支持 MCP 的 AI 智能体中使用你真实的吠陀本命盘。[Vyom](https://vyomastro.com/) 负责计算，解读由你的 AI 撰写。
 
 ```

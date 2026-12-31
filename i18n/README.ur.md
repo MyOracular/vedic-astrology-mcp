@@ -139,3 +139,6 @@ AI سے غلطی ہو سکتی ہے، اس لیے پوچھیں کہ اس نے ک
 اس ریپازٹری میں صرف گائیڈ ہے۔ سرور [Oracular](https://myoracular.com/) ہوسٹ کرتا ہے، اور اس کا کوڈ عوامی نہیں۔
 
 </div>
+
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-myoracular-vedic-astrology-mcp-1c4cbd1a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-myoracular-vedic-astrology-mcp-1c4cbd1a)
+
