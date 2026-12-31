@@ -139,3 +139,6 @@ claude mcp add --transport http vyom https://mcp.myoracular.com/mcp
 يحتوي هذا المستودع على الدليل فقط. تستضيف [Oracular](https://myoracular.com/) الخادم، وشيفرته غير متاحة للعموم.
 
 </div>
+
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-myoracular-vedic-astrology-mcp-1c4cbd1a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-myoracular-vedic-astrology-mcp-1c4cbd1a)
+

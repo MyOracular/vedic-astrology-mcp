@@ -4,6 +4,8 @@
 
 [English](../README.md) · हिन्दी · [বাংলা](README.bn.md) · [ગુજરાતી](README.gu.md) · [اردو](README.ur.md) · [العربية](README.ar.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Русский](README.ru.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-tw.md)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-myoracular-vedic-astrology-mcp-1c4cbd1a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-myoracular-vedic-astrology-mcp-1c4cbd1a)
+
 अपनी असली वैदिक जन्म कुंडली को Claude, ChatGPT, Gemini या MCP सपोर्ट करने वाले किसी भी AI एजेंट में इस्तेमाल करें। गणना [Vyom](https://vyomastro.com/) करता है, और फलादेश आपका AI लिखता है।
 
 ```

@@ -4,6 +4,8 @@
 
 English · [हिन्दी](i18n/README.hi.md) · [বাংলা](i18n/README.bn.md) · [ગુજરાતી](i18n/README.gu.md) · [اردو](i18n/README.ur.md) · [العربية](i18n/README.ar.md) · [Español](i18n/README.es.md) · [Português](i18n/README.pt.md) · [Français](i18n/README.fr.md) · [Italiano](i18n/README.it.md) · [Deutsch](i18n/README.de.md) · [Русский](i18n/README.ru.md) · [日本語](i18n/README.ja.md) · [한국어](i18n/README.ko.md) · [简体中文](i18n/README.zh.md) · [繁體中文](i18n/README.zh-tw.md)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-myoracular-vedic-astrology-mcp-1c4cbd1a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-myoracular-vedic-astrology-mcp-1c4cbd1a)
+
 Use your real Vedic birth chart in Claude, ChatGPT, Gemini or any AI agent that supports MCP. [Vyom](https://vyomastro.com/) does the calculations, and your AI writes the reading.
 
 ```
